@@ -1,0 +1,8 @@
+.demo-controls { display:flex; flex-wrap:wrap; align-items:end; gap: .8rem; margin:1rem 0; }
+.demo-controls label { display:grid; gap:.25rem; min-width:0; max-width:100%; }
+.demo-controls button,.demo-controls select,.demo-controls input { font:inherit; max-width:100%; }
+.demo-controls button,.demo-controls select { padding:.4rem .8rem; border:1px solid var(--line); border-radius:.35rem; color:var(--text); background:var(--soft); }
+.demo-controls button:enabled { cursor:pointer; border-color:var(--muted); }
+.demo-controls button:disabled { opacity:.55; }
+#sign { display:block; max-width:100%; height:auto; max-height:17rem; border:1px solid var(--line); background:white; }
+#reading { font-weight:bold; letter-spacing:.08em; }
