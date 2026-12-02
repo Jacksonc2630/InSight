@@ -1,0 +1,6 @@
+# Install matching CPU torch and torchvision wheels first (see docs/camera-ocr.md).
+torch>=2.6,<3
+torchvision
+easyocr==1.7.2
+opencv-python-headless>=4.10,<5
+numpy
